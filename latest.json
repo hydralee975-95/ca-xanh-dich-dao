@@ -1,0 +1,68 @@
+{
+ "launcher": {
+  "build": 300,
+  "file": "CaXanhDichDao-300.exe",
+  "sha256": "7f5dc1ff8862baab665450dc4d6f074f8537cd11717cef15cdc912cb34c1fca4"
+ },
+ "games": [
+  {
+   "id": "hol",
+   "name": "House of Legacy",
+   "dir": "吾今有世家",
+   "marker": "House of Legacy_Data",
+   "exe": "House of Legacy.exe",
+   "appid": "2503770",
+   "match": [
+    "House of Legacy",
+    "吾今有世家"
+   ],
+   "procs": [
+    "House of Legacy"
+   ],
+   "bepinex": true,
+   "mine": [
+    "BepInEx/plugins/VietFont.dll",
+    "BepInEx/plugins/VietFont_Extra.txt",
+    "BepInEx/plugins/MeVietHoa.dll",
+    "BepInEx/plugins/locales/vi-VN/Vanilla.json"
+   ],
+   "a": "#8E3A2E",
+   "b": "#341A1E",
+   "kind": "Mô phỏng, Chiến thuật",
+   "short": "Vực dậy một gia tộc sa sút, đấu trí với các thế gia và leo lên đỉnh cao quyền lực.",
+   "about": "Làm chủ một gia tộc sa sút thời cổ đại Trung Hoa. Xây phủ đệ, dạy dỗ con cháu, cưới gả, buôn bán, thi cử làm quan và đấu trí với các thế gia khác để đưa gia tộc lên đỉnh cao quyền lực qua nhiều đời.",
+   "after": "Vào game > Cài đặt > Ngôn ngữ, chọn tiếng Việt.",
+   "ver": "26-12-2026-02",
+   "file": "hol-26-12-2026-02.zip",
+   "sha256": "c4933dc591bce9f78184b566baf7bfde8314ea724211b42f5adc736ac5811b9f"
+  },
+  {
+   "id": "bmh",
+   "name": "Be My Horde",
+   "dir": "Be My Horde",
+   "marker": "BeMyHorde/Content/Paks/BeMyHorde-Windows.pak",
+   "exe": "BeMyHorde.exe",
+   "appid": "2499520",
+   "match": [
+    "Be My Horde"
+   ],
+   "procs": [
+    "BeMyHorde",
+    "BeMyHorde-Win64-Shipping"
+   ],
+   "bepinex": false,
+   "mine": [
+    "BeMyHorde/Content/Paks/BeMyHorde-Windows_P.pak"
+   ],
+   "a": "#5C3480",
+   "b": "#1A142E",
+   "kind": "Sinh tồn, Roguelite",
+   "short": "Hạ kẻ địch, biến chúng thành thây ma dưới trướng rồi đi chinh phục thế giới.",
+   "about": "Nhập vai nữ pháp sư gọi hồn Moriana. Hạ kẻ địch rồi biến chúng thành thây ma dưới trướng, gom đạo quân ngày một đông, nuốt linh hồn để mạnh lên và chinh phục thế giới. Lần này, bạn mới là phản diện!",
+   "after": "Vào game, để ngôn ngữ là English.",
+   "ver": "26-12-2026-01",
+   "file": "bmh-26-12-2026-01.zip",
+   "sha256": "dd294535eed2aed2ac3bdc2e5c72a89d60fd808f633d49beebad9c054c38c1a8"
+  }
+ ]
+}
